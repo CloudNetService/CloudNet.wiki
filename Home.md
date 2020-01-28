@@ -1,4 +1,4 @@
-### CloudNet 3 Wiki
+# CloudNet 3 Wiki
 
 Welcome to the official Wiki for CloudNet v3!
 
