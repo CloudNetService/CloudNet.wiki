@@ -1,5 +1,5 @@
 <ul>
-  <li>Home</li>
+  <li href="Bridge-module">Home</li>
   <li>Commands</li>
   <li>Components</li>
   <li>Default modules
