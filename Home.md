@@ -43,18 +43,18 @@ CloudNet helps to create your own Minecraft network of any size by providing a r
 - A **really big API** for **asynchronously** programming or **synchronously** programming
 - A **Bridge module**, which includes the basics for the Bukkit, Sponge, BungeeCord and Nukkit API and for BungeeCord a /cloudnet command to dispatch the console of CloudNet ingame
 - **BungeeCord exploit protection** with the Bridge Module for BungeeCord MC **1.8.8+** and Velocity
-- **Random Hub** and **/hub** command with the Bridge Module for BungeeCord MC **1.8.8+**, Velocity and ProxProx
-- **/cloudnet** command which dispatches the console of CloudNet Ingame for BungeeCord MC **1.8.8+**, Velocity and ProxProx
+- **Random Hub** and **/hub** command with the Bridge Module for BungeeCord MC **1.8.8+** and Velocity
+- **/cloudnet** command which dispatches the console of CloudNet Ingame for BungeeCord MC **1.8.8+** and Velocity
 - A live, ingame, sorted signs system for Bukkit and Sponge with a dynamic animation and configuration for each group.
-- A **SyncProxy module**, which include the **synchronization between two or more BungeeCord services** in one group.
+- A **SyncProxy module**, which includes the **synchronization between two or more BungeeCord services** in one group.
 - **Motd** layout configuration and synchronizing between Proxys with **SyncProxy module**
 - **Animated Tablist** configuration with **SyncProxy module**
-- A **Permissions module** which integrate the CloudNet user permissions system into the services plugin managers
+- A **Permissions module** which integrates the CloudNet user permissions system into the services plugin managers
 - A **Smart module** for advanced configurations and automatic task management
 - A **Cloudflare module** for dynamic adding and removing of DNS records for multi BungeeCord services
 - A **Report module** Easily create reports to hear the services or node in the cluster and provide easy support.
 - A **Storage SFTP/FTP/FTPS Module** to transport templates from an external server via SFTP / FTP / FTPS
-- A **MySQL/MariaDB database support module** as alternative central database for CloudNet data by other modules
+- A **MySQL/MariaDB database support module** as an alternative central database for CloudNet data by other modules
 - Memory management protection
 - CPU management protection
 
