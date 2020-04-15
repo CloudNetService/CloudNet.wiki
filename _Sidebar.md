@@ -7,3 +7,5 @@
   * [Signs module](Signs-module)
   * [SyncProxy module](SyncProxy-module)
   * [CloudPerms module](CloudPerms-module)
+  * [Smart module](Smart-module)
+  * [Cloudflare module](Cloudflare-module)
