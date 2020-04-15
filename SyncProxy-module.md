@@ -10,12 +10,12 @@ All placeholders for the tab list header/footer:
 %proxy_task_name% ------------ The name of the task of the proxy the player is connected to
 %name% ----------------------- The name of the player
 %ping% ----------------------- The current ping of the player
-%time% ----------------------- The current time - Format: Hour:Minute:Second
-%group% ---------------------- The name of the players highest permission group
-%prefix% --------------------- The prefix of the players highest permission group
-%suffix% --------------------- The suffix of the players highest permission group
-%display% -------------------- The display of the players highest permission group
-%color% ---------------------- The color of the players highest permission group
+%time% ----------------------- The current time - Format: Hour:Minute:Second (Only with [CloudNet CloudPerms](CloudPerms-module))
+%group% ---------------------- The name of the players highest permission group (Only with [CloudNet CloudPerms](CloudPerms-module))
+%prefix% --------------------- The prefix of the players highest permission group (Only with [CloudNet CloudPerms](CloudPerms-module))
+%suffix% --------------------- The suffix of the players highest permission group (Only with [CloudNet CloudPerms](CloudPerms-module))
+%display% -------------------- The display of the players highest permission group (Only with [CloudNet CloudPerms](CloudPerms-module))
+%color% ---------------------- The color of the players highest permission group (Only with [CloudNet CloudPerms](CloudPerms-module))
 ```
 
 All placeholders for the MOTD:
