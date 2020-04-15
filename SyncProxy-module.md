@@ -15,7 +15,8 @@ All placeholders for the tab list header/footer:
 %prefix% --------------------- The prefix of the players highest permission group
 %suffix% --------------------- The suffix of the players highest permission group
 %display% -------------------- The display of the players highest permission group
-%color% ---------------------- The color of the players highest permission group```
+%color% ---------------------- The color of the players highest permission group
+```
 
 All placeholders for the MOTD:
 ```
@@ -24,4 +25,5 @@ All placeholders for the MOTD:
 %task% ----------------------- The name of the task of the proxy the MOTD has been sent from
 %node% ----------------------- The node of the proxy the MOTD has been sent from is running on
 %online_players% ------------- The current amount of online players on the network
-%max_players% ---------------- The current amount of max players on the network```
+%max_players% ---------------- The current amount of max players on the network
+```
