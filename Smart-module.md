@@ -25,7 +25,7 @@ The basic configuration of the Smart module looks like this:
 It can be found in the tasks in the `local/tasks` directory of your Cloud.
 
 If you want to use any of those options, you have to set `enabled` to `true`, now you have plenty of options.
-- The priority defines which task should be handled first
+- The `priority` defines which task should be handled first
 - `directTemplatesAndInclusionsSetup`: if enabled, templates and inclusions will be installed onto the service after it has been prepared, if disabled, they will be installed directly before the service is being started
 - `preparedServices`: This will always keep the specified amount of services created in the `PREPARED` state so that they can directly be started without having to copy the templates (if directTemplatesAndInclusionsSetup is enabled)
 - `dynamicMemoryAllocation`: We don't recommend you to use this, but it will use the free memory of the current Node in percent, if it is more than 50 %, it will remove the range in percentage of the calculated percent from the max memory if the task, otherwise it will add them
