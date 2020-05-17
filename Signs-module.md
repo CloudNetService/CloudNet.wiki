@@ -1,5 +1,7 @@
 # CloudNet v3 - Signs Module
 
+![image](https://user-images.githubusercontent.com/37866812/82153992-31a45f80-986b-11ea-8440-fce6210bf95b.png)
+
 The sign system has a sorted, animated live-updating sign system, depending on the order of occupation. The tags can even be targeted to specific groups with a template path limitation, which will then only show services with the specified template. Every service behind the signs themselves needs the [CloudNet Bridge module](Bridge-module), so that the information for the presentation on the signs is available. Otherwise, the signs will only show the server in the starting phase.
 The signs can be managed using the /cloudsign command, which is available on Bukkit or Nukkit servers.
 
@@ -25,3 +27,4 @@ These are all placeholders that can be used in the SignLayout:
 %state% ---------------------- The current state of the service on the sign (can only be set with the API)
 %version% -------------------- The server version of the service on the sign
 %whitelist% ------------------ "Enabled" or "Disabled" - Spigots whitelist```
+
