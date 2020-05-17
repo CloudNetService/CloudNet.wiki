@@ -41,7 +41,7 @@ The default configuration looks like this:
 }```
 
 The `discordRPC` section is where you can configure the rich presence on Discord. If you disable it, LabyMod will show their default message which would be 
-```
+```json
 DOMAIN
 Ingame
 ```
