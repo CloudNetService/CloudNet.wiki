@@ -9,3 +9,4 @@
   * [CloudPerms module](CloudPerms-module)
   * [Smart module](Smart-module)
   * [Cloudflare module](Cloudflare-module)
+  * [LabyMod module](LabyMod-module)
