@@ -43,8 +43,7 @@ The default configuration looks like this:
 The `discordRPC` section is where you can configure the rich presence on Discord. If you disable it, LabyMod will show their default message which would be 
 ```
 DOMAIN
-Ingame
-```
+Ingame```
 
 `discordJoinMatch` is where you can configure the `Ask to join` button in the Discord rich presence. If you disable it, the button won't be available.
 
