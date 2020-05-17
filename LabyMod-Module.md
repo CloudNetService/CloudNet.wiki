@@ -50,3 +50,5 @@ Ingame
 The `discordJoinMatch` section is where you can configure the `Ask to join` button in the Discord rich presence. If you disable it, the button won't be available.
 
 `discordSpectateEnabled` and `excludedSpectateGroups` are used for the `Spectate` button in the Discord rich presence. If you disable it, the button won't be available. If it is enabled, it will be shown whenever a user plays on a server which is in the INGAME state.
+
+Whenever a Discord user connects using one of those buttons, LabyMod will be started and they will connect to the domain/ip specified at `loginDomain`, after that they will be sent to the server of the user.
