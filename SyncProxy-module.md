@@ -4,6 +4,7 @@ The SyncProxy module manages the MOTD and tab list header and footer to synchron
 
 ![image](https://user-images.githubusercontent.com/37866812/82154131-2bfb4980-986c-11ea-97f6-78a985ae1006.png)
 ![image](https://user-images.githubusercontent.com/37866812/82154132-2d2c7680-986c-11ea-84bc-17e5aa9385d0.png)
+![image](https://user-images.githubusercontent.com/37866812/82154157-4f25f900-986c-11ea-8c0e-f5b50cf92cbe.png)
 
 
 All placeholders for the tab list header/footer:
