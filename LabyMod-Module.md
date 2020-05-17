@@ -53,7 +53,7 @@ The `discordJoinMatch` section is where you can configure the `Ask to join` butt
 
 Whenever a Discord user connects using one of those buttons, LabyMod will be started and they will connect to the domain/ip specified at `loginDomain`, after that they will be sent to the server of the user.
 
-The available `displayType`s are the following:
+The available `displayType`s are the following:<br>
 `SERVICE` - display the name of the service<br>
 `TASK` - display the name of the task<br>
 `FIRST_GROUP` - display the name of the first group of the service<br>
