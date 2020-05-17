@@ -2,6 +2,10 @@
 
 The SyncProxy module manages the MOTD and tab list header and footer to synchronize proxy services within a group. It also has a maintenance mode with a whitelist or a permission (Due to missing features in BungeeCord, the permission only works in combination with [CloudNet CloudPerms](CloudPerms-module)). 
 
+![image](https://user-images.githubusercontent.com/37866812/82154131-2bfb4980-986c-11ea-97f6-78a985ae1006.png)
+![image](https://user-images.githubusercontent.com/37866812/82154132-2d2c7680-986c-11ea-84bc-17e5aa9385d0.png)
+
+
 All placeholders for the tab list header/footer:
 ```
 %proxy% ---------------------- The name of the proxy the player is connected to
