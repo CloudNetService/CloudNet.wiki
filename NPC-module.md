@@ -16,33 +16,44 @@ skinOwnerName ----------- The name of the minecraft profile the NPCs' textures w
 itemInHand -------------- The name of the  Bukkit Material the NPC will hold in his main hand
 shouldLookAtPlayer ------ If the NPC should look at the player
 shouldImitatePlayer ----- If the NPC should imitate the player (attack animation and sneaking)
-rightClickAction -------- The action which will be executed when a player right-clicks an NPC
-leftClickAction --------- The action which will be executed when a player left-clicks an NPC
+infoLine ---------------- The hologram which is shown above the NPC
+rightClickAction -------- The action which will be executed when a player right-clicks the NPC
+leftClickAction --------- The action which will be executed when a player left-clicks the NPC
 
 Available actions are OPEN_INVENTORY, DIRECT_CONNECT_HIGHEST_PLAYERS, DIRECT_CONNECT_LOWEST_PLAYERS, DIRECT_CONNECT_RANDOM and NOTHING
 ```
 
+Placeholders for the InfoLine:
+```
+%group% | %g% -------------- The targetGroup of the NPC
+%online_players% | %o_p& --- The total amount of players which are only on services of the NPC targetGroup
+%max_players% | %m_p& ------ The total amount of max players from all services of the NPC targetGroup
+%online_servers% | %o_s% --- The amount of servers of the NPC targetGroup which are online
+```
 
+## NPC Inventory
 
+![](https://user-images.githubusercontent.com/42209193/82231192-17cb5100-992d-11ea-9376-9b22ac1728f6.png)
 
+Placeholders for items in the inventory:
 ``` 
-%task% ----------------------- The name of the task of the server on the sign
+%task% ----------------------- The name of the task of the server
 %task_id% -------------------- The id of the service (example: Lobby-1 -> 1)
-%group% ---------------------- The target group of the sign
-%name% ----------------------- The name of the service on the sign
-%uuid% ----------------------- The UUID of the service on the sign
-%node% ----------------------- The name of the node the service on the sign is running on
-%environment% ---------------- The environment of the service on the sign
-%life_cycle% ----------------- The current life cycle of the service on the sign
-%runtime% -------------------- The runtime of the service on the sign (Normally "jvm")
-%port% ----------------------- The port of the service on the sign
-%cpu_usage% ------------------ The current CPU usage of the service on the sign
-%threads% -------------------- The current amount of threads of the service on the sign
+%group% ---------------------- The target group of the NPC
+%name% ----------------------- The name of the service 
+%uuid% ----------------------- The UUID of the service
+%node% ----------------------- The name of the node the service is running on
+%environment% ---------------- The environment of the service
+%life_cycle% ----------------- The current life cycle of the service
+%runtime% -------------------- The runtime of the service (Normally "jvm")
+%port% ----------------------- The port of the service
+%cpu_usage% ------------------ The current CPU usage of the service
+%threads% -------------------- The current amount of threads of the service
 %online% --------------------- "Online" or "Offline"
-%online_players% ------------- The current amount of online players of the service on the sign
-%max_players% ---------------- The current amount of max players of the service on the sign
-%motd% ----------------------- The current motd of the service on the sign
-%extra% ---------------------- The current extra of the service on the sign (can only be set with the API)
-%state% ---------------------- The current state of the service on the sign (can only be set with the API)
-%version% -------------------- The server version of the service on the sign
+%online_players% ------------- The current amount of online players of the service
+%max_players% ---------------- The current amount of max players of the service
+%motd% ----------------------- The current motd of the service
+%extra% ---------------------- The current extra of the service (can only be set with the API)
+%state% ---------------------- The current state of the service (can only be set with the API)
+%version% -------------------- The server version of the service
 %whitelist% ------------------ "Enabled" or "Disabled" - Spigots whitelist```
