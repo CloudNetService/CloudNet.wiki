@@ -56,4 +56,36 @@ Placeholders for items in the inventory:
 %extra% ---------------------- The current extra of the service (can only be set with the API)
 %state% ---------------------- The current state of the service (can only be set with the API)
 %version% -------------------- The server version of the service
-%whitelist% ------------------ "Enabled" or "Disabled" - Spigots whitelist```
+%whitelist% ------------------ "Enabled" or "Disabled" - Spigots whitelist
+```
+
+## LabyMod emotes
+
+The module does also offer the possibility to play emotes on the NPCs for LabyMod users.
+This can be configured in the config of the NPC module.
+
+```json
+"labyModEmotes": {
+    "emoteIds": [
+        2,
+	3,
+	49
+    ],
+    "minEmoteDelayTicks": 400,
+    "maxEmoteDelayTicks": 600,
+    "onJoinEmoteIds": [
+	4,
+	20
+    ],
+    "playEmotesSynchronous": false
+}
+```
+
+```
+emoteIds ---------------- A list of LabyMod emote ids which will be played randomly
+minEmoteDelayTicks ------ The minimum amount of time (in ticks) between the emote-play-sequenzes
+maxEmoteDelayTicks ------ The maximum amount of time (in ticks) between the emote-play-sequenzes
+onJoinEmoteIds ---------- A list of LabyMod emote ids which will be played randomly only when the players joins
+playEmotesSynchronous --- If all NPCs should play the same emote
+```
+For a list of all emote ids, see the ![LabyMod developer docs](https://docs.labymod.net/pages/server/emote_api/)
