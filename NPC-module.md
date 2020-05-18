@@ -88,4 +88,4 @@ maxEmoteDelayTicks ------ The maximum amount of time (in ticks) between the emot
 onJoinEmoteIds ---------- A list of LabyMod emote ids which will be played randomly only when the players joins
 playEmotesSynchronous --- If all NPCs should play the same emote
 ```
-For a list of all emote ids, see the ![LabyMod developer docs](https://docs.labymod.net/pages/server/emote_api/)
+For a list of all emote ids, see the [LabyMod developer docs](https://docs.labymod.net/pages/server/emote_api/)
