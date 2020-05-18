@@ -1,7 +1,5 @@
 # CloudNet v3 - NPC module
 
-## What does the "NPC module"?
-
-It adds new server selector NPCs to CloudNet:
-![image](https://user-images.githubusercontent.com/37866812/82153553-724ea980-9868-11ea-89b9-612b1c72f6ec.png)
+The CloudNet NPC module allows spawning of fake-players for server selection.
+![](https://user-images.githubusercontent.com/42209193/82227389-f9af2200-9927-11ea-9891-dcef5b4bbc7c.png)
 
