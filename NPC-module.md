@@ -85,7 +85,7 @@ This can be configured in the config of the NPC module.
 emoteIds ---------------- A list of LabyMod emote ids which will be played randomly
 minEmoteDelayTicks ------ The minimum amount of time (in ticks) between the emote-play-sequenzes
 maxEmoteDelayTicks ------ The maximum amount of time (in ticks) between the emote-play-sequenzes
-onJoinEmoteIds ---------- A list of LabyMod emote ids which will be played randomly only when the players joins
+onJoinEmoteIds ---------- A list of LabyMod emote ids which will be played randomly to a new joined player
 playEmotesSynchronous --- If all NPCs should play the same emote
 ```
-For a list of all emote ids, see the [LabyMod developer docs](https://docs.labymod.net/pages/server/emote_api/)
+For a list of all emote ids, see the [LabyMod developer docs](https://docs.labymod.net/pages/server/emote_api/).
