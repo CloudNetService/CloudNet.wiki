@@ -10,3 +10,4 @@
   * [Smart module](Smart-module)
   * [Cloudflare module](Cloudflare-module)
   * [LabyMod module](LabyMod-module)
+  * [NPC module](NPC-module)
