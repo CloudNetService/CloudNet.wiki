@@ -11,11 +11,15 @@ NPCs can be managed with the ``/cloudnpc`` command.
 
 Every NPC consists of the following properties, which can either be set on creation, or can be edited with the ``/cloudnpc edit`` command.
 ``` 
-targetGroup ----------------------- The group services must have to make joining over the NPC possible
-skinOwnerName --------------------- The name of the minecraft profile the NPCs' textures will be fetched from (this is only done once, the skin won't change)
-itemInHand ------------------------ The name of the  Bukkit Material the NPC will hold in his main hand
-shouldLookAtPlayer ---------------- If the NPC should look at the player
-shouldImitatePlayer --------------- If the NPC should imitate the player (attack animation and sneaking)
+targetGroup ------------- The group services must have to make joining over the NPC possible
+skinOwnerName ----------- The name of the minecraft profile the NPCs' textures will be fetched from (this is only done once, the skin won't change)
+itemInHand -------------- The name of the  Bukkit Material the NPC will hold in his main hand
+shouldLookAtPlayer ------ If the NPC should look at the player
+shouldImitatePlayer ----- If the NPC should imitate the player (attack animation and sneaking)
+rightClickAction -------- The action which will be executed when a player right-clicks an NPC
+leftClickAction --------- The action which will be executed when a player left-clicks an NPC
+
+Available actions are OPEN_INVENTORY, DIRECT_CONNECT_HIGHEST_PLAYERS, DIRECT_CONNECT_LOWEST_PLAYERS, DIRECT_CONNECT_RANDOM and NOTHING
 ```
 
 
