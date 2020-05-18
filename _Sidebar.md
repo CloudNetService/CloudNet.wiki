@@ -5,9 +5,9 @@
 * Default modules
   * [Bridge module](Bridge-module)
   * [Signs module](Signs-module)
+  * [NPC module](NPC-module)
   * [SyncProxy module](SyncProxy-module)
   * [CloudPerms module](CloudPerms-module)
   * [Smart module](Smart-module)
   * [Cloudflare module](Cloudflare-module)
   * [LabyMod module](LabyMod-module)
-  * [NPC module](NPC-module)
