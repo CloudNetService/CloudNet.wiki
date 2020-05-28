@@ -19,3 +19,11 @@ Groups are intended to summarize services and tasks. Each service belongs to one
 As an example, there is a group called "Lobby", the tasks "Lobby" and "PremiumLobby". Both tasks can have the membership of the group "Lobby". The group "Lobby" might have the template `local:Lobby/default` assigned to, which would mean that every service based on the "Lobby" or "PremiumLobby" task will have this template.
 
 Another example would be the group "Global", you can assign this group to every task with the environment `MINECRAFT_SERVER` and then add a template to this group, now every service based on a task with this environment will have the given template.
+
+## The Templates
+Every service consists of at least one template. It has to contain a `spigot.jar` or similar so that a service will be able to start. You can assign multiple templates to each service as explained above.<br>
+Whenever a new task is created, the template `local:TASK/default` will also be created and assigned to the task automatically.
+
+## The Template Storages
+CloudNet allows the usage of multiple TemplateStorages. By default, CloudNet brings the `local`-TemplateStorage. This means that templates are stored in the `local/templates` directory.<br>
+With modules, Developers can add their own TemplateStorages such as an FTP Storage. 
