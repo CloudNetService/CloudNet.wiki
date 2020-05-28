@@ -23,8 +23,6 @@ Usually, you don't need every dependency, for regular spigot or bungee plugins, 
 You can also take a look into our [examples](https://github.com/CloudNetService/CloudNet-v3/tree/master/cloudnet-examples/src/main) to get further information for some API methods.
 
 ```xml
-<!-- Modules and plugins -->
-
 <!--  cloudnet application for modules (NOT AVAILABLE FOR PLUGINS!) -->
 <dependency>
     <groupId>de.dytanic.cloudnet</groupId>
