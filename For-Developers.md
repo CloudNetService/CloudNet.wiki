@@ -19,6 +19,9 @@
 
 You have to replace `VERSION` with the version which you want to use.
 
+Usually, you don't need every dependency, for regular spigot or bungee plugins, the bridge and wrapper dependencies should be enough.
+You can also take a look into our [examples](https://github.com/CloudNetService/CloudNet-v3/tree/master/cloudnet-examples/src/main) to get further information for some API methods.
+
 ```xml
 <!-- Modules and plugins -->
 
