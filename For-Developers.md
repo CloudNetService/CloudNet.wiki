@@ -4,13 +4,13 @@
 ```xml
 <!--  Maven repository for releases -->
 <repository>
-    <id>releases</id>
+    <id>cloudnet-releases</id>
     <url>https://repo.cloudnetservice.eu/repository/releases/</url>
 </repository>
 
 <!--  Maven repository for snapshots -->
 <repository>
-    <id>snapshots</id>
+    <id>cloudnet-snapshots</id>
     <url>https://repo.cloudnetservice.eu/repository/snapshots/</url>
 </repository>
 ```
