@@ -1,4 +1,4 @@
-# Permission management for CloudNet Web
+# Permission management for CloudNet
 
 CloudNet has internal user management to secure certain operations, for example via the REST API.
 With the `perms` command, the permissions of each user or role can be managed individually.
