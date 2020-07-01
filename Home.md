@@ -56,14 +56,14 @@ CloudNet helps to create your own Minecraft network of any size by providing a r
 - Memory management protection
 - CPU management protection
 
-## Minimal requirements
+## Minimal requirements (1 Lobby, 1 Proxy)
 - Java 8 JRE (alt. 10 or 11)
 - 128MB JVM Heap size
 - 2GB DDR3 System memory
 - 2 virtual cores
 - Internet connection
 
-## Recommended requirements
+## Recommended requirements (always depends on the number of servers, players and the performance of your plugins, spigot)
 - Java 11 JRE
 - 512MB JVM Heap size
 - 8GB DDR3 system memory
