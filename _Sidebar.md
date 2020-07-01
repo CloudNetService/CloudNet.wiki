@@ -17,3 +17,4 @@
 * For Developers
   * [Getting started](Maven)
   * [Simple API Methods](Simple-API-Methods)
+  * [Advanced module API](Module-API)
