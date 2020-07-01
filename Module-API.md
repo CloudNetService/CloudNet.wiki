@@ -44,3 +44,5 @@ public void enable() {
   // ...
 }
 ```
+
+Anything else basically works exactly the same as on the [Wrapper](Simple-API-Methods).
