@@ -10,14 +10,14 @@ To be recognized as a module, your Jar has to contain a `module.json`.
   "name": "CloudNet-TestModule",
   "version": "1.0",
   "main": "de.dytanic.cloudnet.examples.ExampleModule",
-  "author": "CloudNetService",                          # optional
-  "description": "The example module",                  # optional
-  "website": "https://cloudnetservice.eu",              # optional
+  "author": "CloudNetService",                          // optional
+  "description": "The example module",                  // optional
+  "website": "https://cloudnetservice.eu",              // optional
   "properties": {
-    "test_property_for_runtime": "foo bar"              # optional
+    "test_property_for_runtime": "foo bar"              // optional
   },
-  "dataFolder": "modules/CloudNet-TestModule",          # optional
-  "dependencies": [                                     # optional
+  "dataFolder": "modules/CloudNet-TestModule",          // optional
+  "dependencies": [                                     // optional
     {
       "group": "net.sf.jopt-simple",
       "name": "jopt-simple",
@@ -25,7 +25,7 @@ To be recognized as a module, your Jar has to contain a `module.json`.
       "repo": "maven"
     }
   ],
-  "repos": [                                            # optional
+  "repos": [                                            // optional
     {
       "name": "maven",
       "url": "https://repo1.maven.org/maven2"
