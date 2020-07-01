@@ -3,9 +3,9 @@
 * [Commands](Commands)
 * [Components](Components)
 * [Permissions](Permissions)
-* [For developers](For-Developers)
 * For Developers
-  * [Get started](Maven)
+  * [Getting started](Maven)
+  * [Simple API Methods](Simple-API-Methods)
 * Default modules
   * [Bridge module](Bridge-module)
   * [Signs module](Signs-module)
