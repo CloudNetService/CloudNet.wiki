@@ -15,6 +15,8 @@ You can create new services by using the methods in [CloudNetDriver#getCloudServ
 ## Version 3.4 Snapshot
 You can create new services by using [ServiceConfiguration.builder()]() and [ServiceConfiguration#createNewService()](), the required parameters in the builder can be found in the [Javadocs]().
 
+After they have been created (the method doesn't matter), you can start the new service by using [ServiceInfoSnapshot#provider#start()](https://cloudnetservice.eu/cloudnet/docs/v3.3.0-RELEASE/de/dytanic/cloudnet/driver/provider/service/SpecificCloudServiceProvider.html#start()). Just make sure to check whether they could be created (null-check).
+
 # Permission management
 
 Every method is accessible through the PermissionManagement, you can get an instance by using [CloudNetDriver#getPermissionManagement()](https://cloudnetservice.eu/cloudnet/docs/v3.3.0-RELEASE/de/dytanic/cloudnet/driver/CloudNetDriver.html#getPermissionManagement()).
