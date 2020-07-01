@@ -20,3 +20,15 @@ You can create new services by using [ServiceConfiguration.builder()]() and [Ser
 Every method is accessible through the PermissionManagement, you can get an instance by using [CloudNetDriver#getPermissionManagement()](https://cloudnetservice.eu/cloudnet/docs/v3.3.0-RELEASE/de/dytanic/cloudnet/driver/CloudNetDriver.html#getPermissionManagement()).
 
 If you want to modify a user, you can either use the new method [PermissionManagement#modifyUser()]() (since 3.4) or get the user, modify it and then update it by using [PermissionManagement#updateUser()](https://cloudnetservice.eu/cloudnet/docs/v3.3.0-RELEASE/de/dytanic/cloudnet/driver/permission/IPermissionManagement.html#updateUser(de.dytanic.cloudnet.driver.permission.IPermissionUser)).
+
+# ServiceTask management
+
+Every method is accessible through the ServiceTaskProvider, you can get an instance by using [CloudNetDriver#getServiceTaskProvider()](https://cloudnetservice.eu/cloudnet/docs/v3.3.0-RELEASE/de/dytanic/cloudnet/driver/CloudNetDriver.html#getServiceTaskProvider()).
+
+If you want to modify a task, you have to call [ServiceTaskProvider#addPermanentServiceTask()](https://cloudnetservice.eu/cloudnet/docs/v3.3.0-RELEASE/de/dytanic/cloudnet/driver/provider/ServiceTaskProvider.html#addPermanentServiceTask(de.dytanic.cloudnet.driver.service.ServiceTask)) to update it.
+
+# Group management
+
+Every method is accessible through the GroupConfigurationProvider, you can get an instance by using [CloudNetDriver#getGroupConfigurationProvider()](https://cloudnetservice.eu/cloudnet/docs/v3.3.0-RELEASE/de/dytanic/cloudnet/driver/CloudNetDriver.html#getGroupConfigurationProvider()).
+
+If you want to modify a task, you have to call [ServiceTaskProvider#addGroupConfiguration()](https://cloudnetservice.eu/cloudnet/docs/v3.3.0-RELEASE/de/dytanic/cloudnet/driver/provider/GroupConfigurationProvider.html#addGroupConfiguration(de.dytanic.cloudnet.driver.service.GroupConfiguration))) to update it.
