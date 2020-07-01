@@ -2,6 +2,7 @@
 * [Setup](Setup)
 * [Commands](Commands)
 * [Components](Components)
+* [Permissions](Permissions)
 * [For developers](For-Developers)
 * Default modules
   * [Bridge module](Bridge-module)
