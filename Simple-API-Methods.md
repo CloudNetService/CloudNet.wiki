@@ -9,8 +9,14 @@ You can also take a look into our [examples](https://github.com/CloudNetService/
 
 # Creating services
 
-## Version 3.4 Snapshot
-You can create new services by using [ServiceConfiguration.builder()]() and [ServiceConfiguration#createNewService()](), the required parameters in the builder can be found in the [Javadocs]()
-
 ## Version 3.3 Release
 You can create new services by using the methods in [CloudNetDriver#getCloudServiceFactory()](https://cloudnetservice.eu/cloudnet/docs/v3.3.0-RELEASE/de/dytanic/cloudnet/driver/CloudNetDriver.html#getCloudServiceFactory()).
+
+## Version 3.4 Snapshot
+You can create new services by using [ServiceConfiguration.builder()]() and [ServiceConfiguration#createNewService()](), the required parameters in the builder can be found in the [Javadocs]().
+
+# Permission management
+
+Every method is accessible through the PermissionManagement, you can get an instance by using [CloudNetDriver#getPermissionManagement()](https://cloudnetservice.eu/cloudnet/docs/v3.3.0-RELEASE/de/dytanic/cloudnet/driver/CloudNetDriver.html#getPermissionManagement()).
+
+If you want to modify a user, you can either use the new method [PermissionManagement#modifyUser()]() (since 3.4) or get the user, modify it and then update it by using [PermissionManagement#updateUser()](https://cloudnetservice.eu/cloudnet/docs/v3.3.0-RELEASE/de/dytanic/cloudnet/driver/permission/IPermissionManagement.html#updateUser(de.dytanic.cloudnet.driver.permission.IPermissionUser)).
