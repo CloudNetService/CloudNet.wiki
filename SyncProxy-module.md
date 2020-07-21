@@ -2,9 +2,9 @@
 
 The SyncProxy module manages the MOTD and tab list header and footer to synchronize proxy services within a group. It also has a maintenance mode with a whitelist or a permission (Due to missing features in BungeeCord, the permission only works in combination with [CloudNet CloudPerms](CloudPerms-module)). 
 
-![image](https://user-images.githubusercontent.com/37866812/82154131-2bfb4980-986c-11ea-97f6-78a985ae1006.png)
-![image](https://user-images.githubusercontent.com/37866812/82154308-35d17c80-986d-11ea-83d6-83f97d70172a.png)
-![image](https://user-images.githubusercontent.com/37866812/82154333-66b1b180-986d-11ea-9b59-f73b2632aa1a.png)
+![image](https://user-images.githubusercontent.com/37866812/88041875-5529a600-cb4b-11ea-8e1f-41d18835b29b.png)
+![image](https://user-images.githubusercontent.com/37866812/88041919-65418580-cb4b-11ea-8c1e-7c32bbac92aa.png)
+![image](https://user-images.githubusercontent.com/37866812/88042034-91f59d00-cb4b-11ea-85e3-735ef5ff199d.png)
 
 
 All placeholders for the tab list header/footer:
