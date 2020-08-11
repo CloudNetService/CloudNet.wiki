@@ -17,7 +17,7 @@
 
 ## Here you can find all official dependencies
 
-You have to replace `VERSION` with the version which you want to use.
+You have to replace `VERSION` with the version which you want to use. (e.g. 3.3.0-RELEASE or 3.4.0-SNAPSHOT)
 
 Usually, you don't need every dependency, for regular spigot or bungee plugins, the bridge and wrapper dependencies should be enough.
 
